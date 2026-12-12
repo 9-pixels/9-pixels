@@ -14,7 +14,7 @@ Building real tools for real problems — no fluff.
 
 - be a good developer without **AI**.
 - learn Rust because "rebuild it with rust".
-- Privacy
+- **Privacy**
 
 ## What I'm building
 
