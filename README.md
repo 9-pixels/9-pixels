@@ -2,18 +2,18 @@
 
 Independent open-source software developer based in ****, ******
 
-Building real tools for real problems — no fluff.
+I build tools for my ``env``, and for people like me.
 
 ## Skills
 
 - **Languages:** Python, C, SQL, Rust
-- **Systems:** NixOS, linux 
-- **Tools:** Git, docker, neovim , CLI development, ghostty
+- **Systems:** NixOS, Linux 
+- **Tools:** Git, Docker, Neovim, Ghostty
 
 ## Goals
 
-- be a good developer without **AI**.
-- learn Rust because "rebuild it with rust".
+- Be a good developer, even without **AI**.
+- Learn Rust, because "rebuild it in Rust".
 - **Privacy**
 
 ## What I'm building
